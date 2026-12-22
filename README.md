@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="100%" src="assets/banner.svg" alt="Yeray Trujillo Castro — Software Developer · DAW Student" />
+  <img width="100%" src="assets/banner.svg?v=2" alt="YerayTC — Software Developer" />
 </p>
 
 <p align="center">
