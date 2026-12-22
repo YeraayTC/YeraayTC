@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="100%" src="assets/banner.svg?v=2" alt="YerayTC — Software Developer" />
+  <img width="100%" src="assets/banner-galaxy.svg" alt="YerayTC — Software Developer · DAW Student" />
 </p>
 
 <p align="center">
