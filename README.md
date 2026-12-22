@@ -3,12 +3,13 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1200&color=3B82F6&center=true&vCenter=true&width=560&lines=DAW+student+%C2%B7+M%C3%A1laga;Full-stack+developer+in+the+making;I+learn+by+building+real+products" alt="DAW student · Málaga — Full-stack developer in the making — I learn by building real products" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1200&color=3B82F6&center=true&vCenter=true&width=560&lines=DAW+student+%C2%B7+Software+developer;I+build+software+that+helps+people;Web+apps+%C2%B7+Mobile+apps+%C2%B7+Automation" alt="DAW student · Software developer — I build software that helps people — Web apps · Mobile apps · Automation" />
 </p>
 
 <p align="center">
-  I learn by shipping complete products: web apps, mobile apps, bots and small tools.<br />
-  Currently in my 2nd year of <b>DAW</b> (Web Application Development), building <b>Fitness APP</b>, <b>GlucoSystem</b> and <b>Zeliako</b>.
+  I'm a <b>DAW student</b> and <b>software developer</b>.<br />
+  I build software with one purpose: to help people by improving and simplifying their daily lives.<br />
+  Currently in my 2nd year of <b>DAW</b> (Web Application Development), working on <b>Fitness APP</b>, <b>GlucoSystem</b> and <b>Zeliako</b>.
 </p>
 
 <p align="center">
