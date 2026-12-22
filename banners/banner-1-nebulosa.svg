@@ -301,5 +301,5 @@
 </g>
 <text x="640" y="168" text-anchor="middle" font-family="'SF Pro Display','SF Pro Text',Inter,'Segoe UI',system-ui,-apple-system,Roboto,'Helvetica Neue',Arial,sans-serif" font-size="98" font-weight="700" letter-spacing="1" fill="url(#b1name)" filter="url(#b1textglow)">YerayTC</text>
 <rect x="560" y="196" width="160" height="2" rx="1" fill="url(#b1line)"/>
-<text x="640" y="252" text-anchor="middle" font-family="'SF Pro Display','SF Pro Text',Inter,'Segoe UI',system-ui,-apple-system,Roboto,'Helvetica Neue',Arial,sans-serif" font-size="24" font-weight="500" letter-spacing="0.4" fill="#c4b5fd">Building software that makes life easier</text>
+<text x="640" y="280" text-anchor="middle" font-family="'SF Pro Display','SF Pro Text',Inter,'Segoe UI',system-ui,-apple-system,Roboto,'Helvetica Neue',Arial,sans-serif" font-size="24" font-weight="500" letter-spacing="0.4" fill="#c4b5fd">Building software that makes life easier</text>
 </svg>

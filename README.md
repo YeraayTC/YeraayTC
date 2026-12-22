@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="100%" src="assets/banner-galaxy-v3.svg" alt="YerayTC — Software Developer · DAW Student" />
+  <img width="100%" src="assets/banner-galaxy-v4.svg" alt="YerayTC — Software Developer · DAW Student" />
 </p>
 
 I'm a **DAW student** and **software developer**. I build software with one purpose: to help people by improving and simplifying their daily lives.
