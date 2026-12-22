@@ -1,9 +1,5 @@
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:3b82f6,100:8b5cf6&height=190&section=header&text=Yeray%20Trujillo&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=38" alt="Yeray Trujillo" />
-</p>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1200&color=3B82F6&center=true&vCenter=true&width=560&lines=DAW+student+%C2%B7+Software+developer;I+build+software+that+helps+people;Web+apps+%C2%B7+Mobile+apps+%C2%B7+Automation" alt="DAW student · Software developer — I build software that helps people — Web apps · Mobile apps · Automation" />
+  <img width="100%" src="assets/banner.svg" alt="Yeray Trujillo Castro — Software Developer · DAW Student" />
 </p>
 
 <p align="center">
@@ -62,12 +58,12 @@
 <!--
 Stats cards are commented out because the account has no public repos yet and they would render
 empty ("No languages data", rank C). Uncomment this block once you make a few repos public
-(keep the same tokyonight theme so every card matches).
+(keep the same synthwave theme so every card matches the purple banner).
 
 ## 📊 GitHub stats
 
 <p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=YeraayTC&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="YeraayTC's GitHub stats" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YeraayTC&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=YeraayTC&show_icons=true&theme=synthwave&hide_border=true&count_private=true" alt="YeraayTC's GitHub stats" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YeraayTC&layout=compact&theme=synthwave&hide_border=true&langs_count=8" alt="Top languages" />
 </p>
 -->
